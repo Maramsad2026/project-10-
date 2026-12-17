@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #11111b;
+    color: white;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 18px;
+    background-color: #191929;
+    border: 2px solid #343440;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #ffc107;
+}
+
+.search-box input::placeholder {
+    color: #777780;
+}
+
+.search-box button {
+    background-color: #ffc107;
+    color: black;
+    border: none;
+    border-radius: 12px;
+    padding: 15px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background-color: #e5ac00;
+}
+
+.recent-searches p {
+    color: #888890;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+#history {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.history-btn {
+    background-color: #191929;
+    color: #ffc107;
+    border: 1px solid #343440;
+    border-radius: 8px;
+    padding: 8px 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.history-btn:hover {
+    background-color: #ffc107;
+    color: black;
+}
+
+.weather-card {
+    background-color: #191929;
+    border: 1px solid #343440;
+    border-radius: 15px;
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 500px;
+    text-align: center;
+}
+
+.weather-card h2 {
+    color: #ffc107;
+    margin-bottom: 15px;
+}
+
+#weatherIcon {
+    font-size: 65px;
+    margin: 15px 0;
+}
+
+#temperature {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+#description {
+    color: #b5b5bf;
+    font-size: 18px;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.detail {
+    background-color: #11111b;
+    padding: 20px 10px;
+    border-radius: 10px;
+}
+
+.detail p {
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+.detail strong {
+    color: #ffc107;
+}
+
+#message {
+    text-align: center;
+    color: #ffc107;
+    margin-top: 25px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 25px 15px;
+    }
+
+    .search-box input {
+        font-size: 13px;
+        padding: 14px 10px;
+    }
+
+    .search-box button {
+        padding: 12px 20px;
+    }
+
+    .weather-card {
+        padding: 20px;
+    }
+}
